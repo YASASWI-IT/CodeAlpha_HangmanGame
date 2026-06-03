@@ -38,3 +38,5 @@ python hangman.py
 
 ## 👨‍💻 Author
 CodeAlpha Internship Project
+Your Name : Pamarthi Yasaswi
+GitHub: https://github.com/your-username
