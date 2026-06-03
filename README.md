@@ -39,4 +39,4 @@ python hangman.py
 ## 👨‍💻 Author
 CodeAlpha Internship Project
 Your Name : Pamarthi Yasaswi
-GitHub: https://github.com/your-username
+GitHub: https://github.com/YASASWI-IT/CodeAlpha_HangmanGame.git
